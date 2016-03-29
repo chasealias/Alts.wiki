@@ -1,0 +1,1 @@
+Alter Art (()Alterism()) An Emergence Theory, Questioning the Reality of Identity, Bringing Humanity Closer to Singularity, Through Art, Ideas and Culture. @chasealias
